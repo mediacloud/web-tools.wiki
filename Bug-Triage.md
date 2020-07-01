@@ -19,4 +19,5 @@ Bugs are triaged according to the following criteria:
 | **Won't Fix** | - Broken or not needed by an ongoing research project                                                                                                                                                                                                      | Mark as won’t fix and close              |
 | **Remove**    | - Incomplete feature <br> - Unused functionality                                                                                                                                                                                                                      | Remove the code                          |
 
+## Feedback
 We love improving our process. It can and should change and be adapted to our evolving needs.
