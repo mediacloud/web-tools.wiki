@@ -7,6 +7,8 @@ Welcome the technical guide for Media Cloud!
 
 # Tips
 
-Set the environment variable `MAINTENANCE_MODE` to `1` to show the construction gif.
+Set the environment variable `SYSTEM_WARNING` to a string to show the warning banner. Set it to an empty string to disable the warning.
+
+Set the environment variable `MAINTENANCE_MODE` to `1` to show the construction gif and disable queries.
 
 If Source Manager's country list is out of date, run `python -m scripts.generate_country_collection_hierarchy` and commit the updated country list.
